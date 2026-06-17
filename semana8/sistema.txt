@@ -1,0 +1,12 @@
+uname -a
+Este comando muestra información detallada del sistema operativo, como el nombre del sistema, la versión del kernel, 
+la arquitectura del procesador y otros datos técnicos.
+
+whoami
+Este comando muestra el nombre del usuario que está utilizando actualmente el sistema.
+
+¿Por qué es útil conocer esta información al administrar un servidor?
+
+Conocer la información del sistema permite verificar el entorno de trabajo, identificar
+la versión del sistema operativo y confirmar con qué usuario se están ejecutando las tareas.
+Esto ayuda a realizar configuraciones correctas, solucionar problemas y mantener la seguridad del servidor.

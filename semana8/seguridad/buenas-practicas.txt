@@ -1,0 +1,3 @@
+Proteger las contraseñas utilizando claves seguras y diferentes para cada cuenta.
+No compartir credenciales de acceso, como usuarios, contraseñas o códigos de verificación, con otras personas.
+Mantener el software y los sistemas operativos actualizados para corregir vulnerabilidades de seguridad y mejorar la protección de los dispositivos.
